@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Guitar Log — Support</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --card: #1a1a20;
+      --border: #2a2a33;
+      --text: #f2f2f5;
+      --muted: #9a9aa8;
+      --accent: #e8513a;
+      --highlight: #f5b942;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+    header { text-align: center; margin-bottom: 48px; }
+    .logo {
+      width: 88px; height: 88px; border-radius: 20px;
+      background: linear-gradient(135deg, var(--accent), var(--highlight));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 44px; margin: 0 auto 20px;
+    }
+    h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+    .tagline { color: var(--muted); margin-top: 8px; font-size: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h2 { font-size: 18px; font-weight: 600; margin-bottom: 12px; color: var(--highlight); }
+    p { color: var(--text); margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; color: var(--text); }
+    li { margin-bottom: 8px; }
+    .contact {
+      text-align: center;
+      background: linear-gradient(135deg, rgba(232,81,58,0.12), rgba(245,185,66,0.08));
+      border-color: rgba(245,185,66,0.25);
+    }
+    .email {
+      display: inline-block; margin-top: 8px; font-size: 18px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">🎸</div>
+      <h1>My Guitar Log</h1>
+      <p class="tagline">Keep every guitar in your collection gig-ready.</p>
+    </header>
+
+    <div class="card contact">
+      <h2>Need help?</h2>
+      <p>Questions, bugs, or feedback — get in touch and we'll get back to you.</p>
+      <a class="email" href="mailto:roeland.werring@gangkhar.com">roeland.werring@gangkhar.com</a>
+    </div>
+
+    <div class="card">
+      <h2>What it does</h2>
+      <p>My Guitar Log tracks string changes, battery swaps, and shows for each guitar you own, then reminds you before strings go dead or active pickups quit on stage.</p>
+      <ul>
+        <li>Per-guitar logbook with photo, brand, model, and default strings</li>
+        <li>String change and battery tracking</li>
+        <li>Show log with venue and set length</li>
+        <li>Custom reminders by days or number of shows</li>
+        <li>Cloud sync across devices, works offline</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Frequently asked</h2>
+      <p><strong>How do I sync across devices?</strong><br>Sign in with Google, Apple, or an email link. Your collection syncs automatically and works offline.</p>
+      <p><strong>How do I delete a guitar or entry?</strong><br>Open the guitar or log entry, then tap Delete. Deleting a guitar also removes its log entries. Deletions cannot be undone.</p>
+      <p><strong>How do I turn off a reminder?</strong><br>Set the reminder threshold to 0 when editing the guitar.</p>
+      <p><strong>How do I delete my account / data?</strong><br>Use Delete all data in Settings, or email us and we'll remove your account and associated data.</p>
+    </div>
+
+    <div class="card">
+      <h2>Privacy</h2>
+      <p>Your data (guitars, log entries, photos) is stored in your private account and used only to provide sync across your devices. It is not sold or shared. Contact us at the email above to request deletion.</p>
+    </div>
+
+    <footer>
+      © 2026 Roeland Werring · My Guitar Log
+    </footer>
+  </div>
+</body>
+</html>
